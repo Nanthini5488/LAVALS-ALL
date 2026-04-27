@@ -1,0 +1,17 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js"
+    "build": "echo \"No build needed\""
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+  {
+  "name": "Nanthini",
+  "email": "test@gmail.com",
+  "password": "123456"
+}
+}
